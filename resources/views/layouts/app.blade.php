@@ -49,7 +49,9 @@
             <div class="flex justify-between items-center">
                 <div class="w-1/4">
                     <a href="{{ route('home.index') }}">
-                        <img src="{{asset('assets/images/logo.png')}}" alt="Logo" class="max-w-[200px]" />
+                        <h1 class="text-2xl font-bold text-gray-900 hover:text-primary transition font-family-seriffont-family: 'Lobster',font-style: italic">
+                            Athathy
+                        </h1>
                     </a>
                 </div>
 
@@ -200,8 +202,9 @@
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <div>
-                    <img src="{{asset('assets/images/logo-w.png')}}" alt="Logo" class="mb-6 max-w-[200px]" />
-                    <ul class="space-y-2 text-sm">
+<h1 class="text-2xl font-bold text-gray-900 hover:text-primary transition font-family-seriffont-family: 'Lobster',font-style: italic">
+                            Athathy
+                        </h1>                    <ul class="space-y-2 text-sm">
                         <li>ABC, Address Here, Country</li>
                         <li>Call Us: <a href="#" class="hover:text-primary transition">+000 000 0000</a></li>
                         <li>Email: <a href="#" class="hover:text-primary transition">info@surfsidemedia.in</a></li>
